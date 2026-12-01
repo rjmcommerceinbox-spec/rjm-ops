@@ -19,10 +19,11 @@
 - Backups to Google Drive "RJM Ops Backup".
 
 ## Avoiding repeat mistakes
+- Read Drive `CURRENT_STATE.md` first. Never act on an older status without checking it there and in the live source.
 - Check DECISIONS.md, project memory and past chats before proposing anything.
 - Flag any conflict with an earlier decision.
 - Log every decision with date and Rob's approval.
 
 ## Cost control
 - Pull each data source once a week (Monday run). Short answers between runs.
-- Paid tools (Supermetrics, Reply.io) only when they clearly pay for themselves.
+- No paid tool or subscription without Rob's explicit yes. Supermetrics dropped 29 Nov 2026.
