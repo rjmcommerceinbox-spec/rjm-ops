@@ -2,7 +2,9 @@
 
 | Date | Decision / fact | Approved by | Source |
 |---|---|---|---|
-| 2026-12-01 | **Single source of truth:** live status, open items and rules in force live in `CURRENT_STATE.md` in Drive "RJM AI Team/aiteam" (https://drive.google.com/file/d/11UTJay9AQPLbxF7xOLdRVm-H4AIrRTQC/view). Docket owns it (daily rewrite); agents feed `state_updates.md`. This repo keeps the decision log, rules and app code. Every session reads CURRENT_STATE first. | Rob | chat/voice 1 Dec |
+| 2026-12-01 | Rule: any session that completes an action (payment, email sent, order, listing change) records it in CURRENT_STATE (via state_updates.md or Helm) before it ends. Trigger: the 30 Nov ExaClair payment was not recorded. | Rob | chat 1 Dec 08:30 |
+| 2026-11-30 | ExaClair statement £547.12 PAID in full (evening), funded by £500 director's loan (total £3,000). ExaClair balance £0, £500 credit headroom. | Rob | Rob confirmed 1 Dec 08:30 |
+| 2026-12-01 | **Single source of truth:** live status, open items and rules in force live in `CURRENT_STATE.md` in Drive "RJM AI Team/aiteam" (https://drive.google.com/drive/folders/15I5-FbiW9AffejOeJ2KDix6NrYh6Xrgb (file named exactly CURRENT_STATE.md; the newest one wins)). Docket owns it (daily rewrite); agents feed `state_updates.md`. This repo keeps the decision log, rules and app code. Every session reads CURRENT_STATE first. | Rob | chat/voice 1 Dec |
 | 2026-12-01 | Clearance stock from Sam = bigger opportunity: flag same day, buy beyond 77 days' cover; take all if ROI ≥100%, ≥5 sales/mo, not gated; clearance first for cash. | Rob | chat 1 Dec 07:08 |
 | 2026-12-01 | Actual Amazon fees (Nov orders) written to master inventory col O for 10 SKUs; fees ~£0.90/unit above plan. Rhodia 116114C now loss-making – don't reorder. | Rob | Seller Central Transaction View 1 Dec |
 | 2026-11-30 | Exacompta/Guildhall restriction LIFTED on all 11 ASINs (case 13539525452). Return-for-credit cancelled; 65 units to go to FBA. Min/max set 1 Dec. | Amazon | email 30 Nov 13:22 |
