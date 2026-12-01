@@ -5,15 +5,14 @@ One weekly run, every **Monday at 08:00**. Rob opens the MacBook and logs in fir
 
 ## 1. Rules to save usage
 - Pull each data source **once** per run. Don't repeat a search or report already done that week.
-- Read the latest summary notes first (decision log, last week's dashboard), not full history.
+- Read Drive `CURRENT_STATE.md` first (single source of truth since 1 Dec 2026), then the decision log. Not full history.
 - Between Monday runs: short answers only. No new research unless Rob asks.
-- Use Supermetrics or the SP-API for figures, not web searches. Perplexity, Firecrawl or web search only for questions the data can't answer.
+- Use the RJM Amazon App (SP-API) or Seller Central for figures, not web searches. (Supermetrics dropped 29 Nov 2026.) Perplexity, Firecrawl or web search only for questions the data can't answer.
 - Keep outputs short: one dashboard, one action list. Long documents only when Rob asks.
-- Write one weekly note (`weekly/weekly_YYYY-MM-DD.md` and project `claude/weekly_YYYY-MM-DD.md`) and update the decision log once, at the end.
+- Update CURRENT_STATE.md (via `state_updates.md`) and write one weekly note (`weekly/weekly_YYYY-MM-DD.md` and project `claude/weekly_YYYY-MM-DD.md`) and update the decision log once, at the end.
 
 ## 2. Connected apps and what each is for
 - **Amazon SP-API / Seller Central (Mac logged in):** sales, stock, fees, buy box, inbound shipments, settlements.
-- **Supermetrics:** Amazon sales and advertising figures, if connected.
 - **Gmail:** Sam (ExaClair), Natalie (accounts), Pipi, Jing, Sprint – new emails, invoices, quotes. Drafts only.
 - **Google Drive / Sheets and Mac folders:** master inventory, accounts workbook, Sam's catalogue and clearance lists.
 - **Google Calendar and Reminders:** deadlines (ExaClair order cut-offs, VAT, trade mark).
